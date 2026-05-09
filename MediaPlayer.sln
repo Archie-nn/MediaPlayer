@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35806.99 d17.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MediaPlayer", "MediaPlayer.csproj", "{1338D6C8-B067-4B72-B031-F5AD990C1E0D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{1338D6C8-B067-4B72-B031-F5AD990C1E0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1338D6C8-B067-4B72-B031-F5AD990C1E0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1338D6C8-B067-4B72-B031-F5AD990C1E0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1338D6C8-B067-4B72-B031-F5AD990C1E0D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {90BF5F2C-7E17-4B20-893B-6D6B5CA17E8C}
+	EndGlobalSection
+EndGlobal
