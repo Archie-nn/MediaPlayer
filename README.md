@@ -19,7 +19,9 @@
 3. 媒體控制指令透過 wmpVideo.Ctlcontrols 接口，可以直接控制底層播放引擎：載入影片：wmpVideo.URL = ofd.FileName;控制指令：.play(), .pause(), .stop()
 
 # 控制項配置說明
+
 | 控制項ID | 動作功能 |
+|-----------|-----------------|
 | wmpVideo | 影片顯示區域 (Windows Media Player 控制項) |
 | button1開啟檔案 | 選擇影片並預載入 (預設先停止播放)|
 | button2播放 | 開始播放目前載入的媒體 |
